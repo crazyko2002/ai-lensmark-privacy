@@ -74,7 +74,7 @@ Ai LensMark</div>
         <h2>資料讀取及處理方式</h2>
         <p>您同意分頁資料處理方式後，開啟擴充功能選單時，系統會讀取目前分頁的網址，以顯示網站名稱及判斷能否啟用檢查。當您選擇「跟隨畫面檢查」、框選範圍或使用快捷鍵時，Ai LensMark 會在您已授權的分頁運作。為辨識生成線索，擴充功能會讀取網頁元素、可見文字、圖像說明、媒體網址及作品連結，並在本機擷取分頁的可見畫面，再裁剪出需要檢查的部分。擷取的畫面可能包含個人資料或私人通訊。系統會根據捲動、頁面更新及影片播放狀態調整檢查範圍。請避免在敏感頁面啟用本功能。</p>
         <ul>
-          <li><strong>本機檢查</strong>會分析圖像、文字特徵、可見標記及每段影片最多三個畫格。「加強檢查」會額外使用 Smaug 模型，可能增加處理器及記憶體用量，並消耗更多電量。如裝置支援，可透過 WebGPU 使用顯示卡加速。未能使用時，系統會嘗試以處理器執行檢查。</li>
+          <li><strong>本機檢查</strong>會分析圖像、文字特徵、可見標記及每段影片最多三個畫格。「加強檢查」會使用第二個內置圖像模型，可能增加處理器及記憶體用量，並消耗更多電量。如裝置支援，可透過 WebGPU 使用顯示卡加速。未能使用時，系統會嘗試以處理器執行檢查。</li>
           <li><strong>「本機預檢下一屏」</strong>預設關閉。「一鍵開啟全部檢查」會一併啟用此功能及加強檢查，並沿用您的學習設定。啟用後，擴充功能會在本機預先檢查下一個畫面中已載入的文字及可讀取的圖片。如受瀏覽器限制，圖片須待進入可見範圍後才能檢查。</li>
           <li><strong>框選範圍及原圖</strong>只會在本機處理。框選文字時，擴充功能會進行光學文字辨識。選擇、拖放或貼上原圖時，系統會讀取該圖片及可用的檔案名稱，並根據離線信任清單核對內嵌的 C2PA 憑證。關閉原圖檢查頁後，該頁的工作階段便會結束。</li>
         </ul>
@@ -107,7 +107,7 @@ Ai LensMark</div>
       <section id="zh-rights">
         <h2>查詢、更新及第三方授權</h2>
         <p>如有一般或私隱方面的查詢，或希望查閱或改正個人資料，請使用 Chrome 線上應用程式商店中 Ai LensMark 頁面所列的開發者聯絡方式。請勿提供包含個人資料的截圖。如您主動聯絡我們，我們會使用您提供的聯絡資料和問題內容處理查詢。請勿在公開討論區提交私人資料。如資料處理方式有重大變更，我們會在新版本中列明，並按需要重新徵求您的同意。</p>
-        <p>第三方模型、程式及信任清單均受各自的授權及署名要求規限。詳情請參閱擴充功能內「私隱及條款」頁底部的第三方授權。文中提及任何工具或平台，並不表示相關機構認可本擴充功能。</p>
+        <p>第三方模型、程式、信任清單及樣本均受各自的授權及署名要求規限。本條款不限制各項授權賦予您的權利。詳情請參閱擴充功能內「私隱及條款」頁底部的第三方授權。文中提及任何工具或平台，並不表示相關機構認可本擴充功能。</p>
       </section>
     </article>
     <article id="en" lang="en">
@@ -124,7 +124,7 @@ Ai LensMark</div>
         <h2>What does the extension read?</h2>
         <p>Once you consent to tab processing, opening the extension menu reads the current tab URL to show the site name and check whether scanning is available. When you start Follow this tab, select an area or use a shortcut, the extension operates on the authorised tab. It reads page elements, visible text, image descriptions, media URLs and job links to find clues. It captures the visible part of the tab locally and crops relevant areas. Captures may include personal information or private communications. Scrolling, page updates and playback changes determine which items to check. Avoid using this feature on sensitive pages.</p>
         <ul>
-          <li><strong>Local checks</strong> analyse images, writing patterns, visible marks and up to three video frames. Enhanced checks also run Smaug. This can increase CPU, memory or battery use. WebGPU can provide graphics acceleration, with a CPU fallback.</li>
+          <li><strong>Local checks</strong> analyse images, writing patterns, visible marks and up to three video frames. Enhanced checks use a second on-device image model. This can increase CPU, memory or battery use. WebGPU can provide graphics acceleration, with a CPU fallback.</li>
           <li><strong>Local prechecking</strong> is off by default. Start all local checks enables it together with enhanced checks and respects your learning preference. When enabled it reads nearby text and accessible images already loaded by the page. Browser restrictions may prevent checks until an image is visible.</li>
           <li><strong>Selected areas and original files</strong> are processed locally. Text selections use optical character recognition. When you choose, drop or paste an image, the checker reads that image and its file name if available, and checks embedded C2PA credentials against offline trust lists. Closing the checker ends that session.</li>
         </ul>
@@ -157,7 +157,7 @@ Ai LensMark</div>
       <section id="en-rights">
         <h2>Contact, changes and third-party licences</h2>
         <p>For questions, privacy requests, access or corrections, use the developer contact listed on the Ai LensMark page in the Chrome Web Store. If you contact us, we use the contact details and message you provide to respond to your request. Omit private screenshots and keep personal details out of public discussions. New versions will highlight material changes in data use and request fresh consent where needed.</p>
-        <p>Third-party models, software and trust lists retain their own licences and attributions. See the third-party notices at the end of Privacy & terms in the extension. References to tools or platforms imply no endorsement.</p>
+        <p>Third-party models, software, trust lists and samples retain their own licences and attributions. These terms do not limit rights granted under those licences. See the third-party notices at the end of Privacy & terms in the extension. References to tools or platforms imply no endorsement.</p>
       </section>
     </article>
     <nav aria-label="Language links"><a href="#zh" lang="zh-HK">返回繁體中文</a><a href="#en" lang="en">Back to English</a></nav>
