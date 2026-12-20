@@ -61,9 +61,9 @@ Ai LensMark</div>
   </div></header>
   <main class="wrap">
     <article id="zh" lang="zh-HK">
-      <p class="eyebrow">適用於 Chrome 線上應用程式商店版本　·　2026 年 12 月 21 日</p>
+      <p class="eyebrow">Chrome 線上應用程式商店版 0.7.3　·　2026 年 12 月 21 日</p>
       <h1>私隱政策及使用條款</h1>
-      <p class="intro">Ai LensMark 協助您辨識圖片、文字及影片中可能由人工智能生成的內容。所有檢查均在您的裝置上執行。首次使用時，您須先同意分頁資料處理方式，再主動開始檢查。擴充功能不會將檢查內容或個人標記傳送至外部分析服務。</p>
+      <p class="intro">Ai LensMark 協助您辨識圖片、文字及影片中可能由人工智能生成的內容。所有檢查均在您的裝置上執行。首次使用或從舊版升級時，您須先確認下列分頁資料處理方式，再主動開始檢查。擴充功能不會將檢查內容或個人標記傳送至外部分析服務。</p>
       <nav aria-label="章節"><a href="#zh-accuracy">免責聲明</a><a href="#zh-data">資料處理</a><a href="#zh-learning">本機學習</a><a href="#zh-terms">使用條款</a><a href="#zh-hosting">網頁託管</a><a href="#zh-rights">查詢及授權</a></nav>
       <section id="zh-accuracy">
         <h2>免責聲明</h2>
@@ -72,7 +72,8 @@ Ai LensMark</div>
       </section>
       <section id="zh-data">
         <h2>資料讀取及處理方式</h2>
-        <p>您同意分頁資料處理方式後，開啟擴充功能選單時，系統會讀取目前分頁的網址，以顯示網站名稱及判斷能否啟用檢查。當您選擇「跟隨畫面檢查」、框選範圍或使用快捷鍵時，Ai LensMark 會在您已授權的分頁運作。為辨識生成線索，擴充功能會讀取網頁元素、可見文字、圖像說明、媒體網址及作品連結，並在本機擷取分頁的可見畫面，再裁剪出需要檢查的部分。擷取的畫面可能包含個人資料或私人通訊。系統會根據捲動、頁面更新及影片播放狀態調整檢查範圍。請避免在敏感頁面啟用本功能。</p>
+        <p>您同意分頁資料處理方式後，每次開啟擴充功能選單時，系統會讀取目前分頁的網址，以顯示網站名稱及判斷能否啟用檢查。若選擇「暫不使用」，擴充功能不會讀取分頁網址或內容。僅開啟選單不會啟動掃描。</p>
+        <p>當您選擇「跟隨畫面檢查」、框選範圍或使用快捷鍵時，Ai LensMark 會在您已授權的分頁運作。為辨識生成線索，擴充功能會讀取網頁元素、可見文字、圖像說明、媒體網址及作品連結，並在本機擷取分頁的可見畫面，再裁剪出需要檢查的部分。擷取的畫面可能包含個人資料或私人通訊。系統會根據捲動、頁面更新及影片播放狀態調整檢查範圍。請避免在敏感頁面啟用本功能。</p>
         <ul>
           <li><strong>本機檢查</strong>會分析圖像、文字特徵、可見標記及每段影片最多三個畫格。「加強檢查」會使用第二個內置圖像模型，可能增加處理器及記憶體用量，並消耗更多電量。如裝置支援，可透過 WebGPU 使用顯示卡加速。未能使用時，系統會嘗試以處理器執行檢查。</li>
           <li><strong>「本機預檢下一屏」</strong>預設關閉。「一鍵開啟全部檢查」會一併啟用此功能及加強檢查，並沿用您的學習設定。啟用後，擴充功能會在本機預先檢查下一個畫面中已載入的文字及可讀取的圖片。如受瀏覽器限制，圖片須待進入可見範圍後才能檢查。</li>
@@ -82,8 +83,10 @@ Ai LensMark</div>
       <section id="zh-learning">
         <h2>本機學習及個人標記</h2>
         <p>「本機學習」預設開啟。加強檢查可根據本次檢查發現的額外線索，調整同類項目的處理次序。這些臨時統計資料會在停止檢查或轉換網頁時清除。擴充功能不會將模型預測視為正確答案，亦不會自行重新訓練模型。</p>
-        <p>如您主動標記內容為人工智能生成或人手製作，擴充功能會在瀏覽器本機儲存區保留最多 256 項標記。每項包括您的選擇、概略類別，以及以隨機值和 SHA-256 計算的識別摘要。系統根據圖片的概略色彩及亮度分佈（細節較少時採用像素取樣）、正規化文字或影片來源及封面網址計算摘要。相似圖片可能被錯誤配對，同一圖片經縮放或裁剪後亦可能無法識別。原始圖片、文字及網址均不會寫入標記紀錄。識別摘要並非匿名保證。系統亦會儲存該隨機值、版本識別碼、語言、分頁檢查同意紀錄及學習設定。摘要有助比對再次出現的內容，請將其視為私人資料。</p>
-        <p>相符內容會顯示您的標記。累積足夠不同標記後，系統亦可能為評分接近門檻的同類項目顯示個人化弱提示。您可在詳情中撤銷個別標記，或在擴充功能選單中清除全部標記。關閉學習會暫停使用及新增標記，現有紀錄仍會保留。無痕視窗及系統識別為敏感的網頁不使用本機學習。自動識別並不完整，請避免在私人頁面啟用檢查。</p>
+        <p>如您主動標記內容為人工智能生成或人手製作，擴充功能會在瀏覽器本機儲存區保留最多 256 項標記。每項包括您的選擇、概略類別，以及以隨機值和 SHA-256 計算的識別摘要。系統根據圖片的概略色彩及亮度分佈（細節較少時採用像素取樣）、正規化文字或影片來源及封面網址計算摘要。相似圖片可能被錯誤配對，同一圖片經縮放或裁剪後亦可能無法識別。原始圖片、文字及網址均不會寫入標記紀錄。識別摘要並非匿名保證。摘要有助比對再次出現的內容，請將其視為私人資料。</p>
+        <p><strong>本機加密。</strong>擴充功能使用 AES-256-GCM 加密保存標記、類別、識別摘要、計算摘要所用的隨機值、版本識別碼、學習設定、介面語言及分頁檢查同意紀錄。金鑰由瀏覽器在此安裝環境產生，以不可匯出的形式另存於本機。此措施無法防止已控制裝置或瀏覽器的第三方存取資料。金鑰遺失後，我們無法還原標記。</p>
+        <p><strong>舊版升級。</strong>為保護既有資料，擴充功能會在本機將舊版的標記及設定轉為加密紀錄，核對成功後才移除舊副本。轉換失敗時，舊副本可能仍以未加密形式保留，直至重試成功或您主動清除。此程序不讀取網頁。舊版的分頁同意紀錄不會沿用。</p>
+        <p>相符內容會顯示您的標記。累積足夠不同標記後，系統亦可能為評分接近門檻的同類項目顯示個人化弱提示。您可在詳情中撤銷個別標記，或在一般網頁開啟擴充功能選單，在「本機學習」下選擇「清除標記」並確認。關閉學習會暫停使用及新增標記，現有紀錄仍會保留。無痕視窗及系統識別為敏感的網頁不使用本機學習。自動識別並不完整，請避免在私人頁面啟用檢查。</p>
       </section>
       <section>
         <h2>資料保留、移除及權限</h2>
@@ -111,9 +114,9 @@ Ai LensMark</div>
       </section>
     </article>
     <article id="en" lang="en">
-      <p class="eyebrow">Chrome Web Store edition　·　21 December 2026</p>
+      <p class="eyebrow">Chrome Web Store edition 0.7.3　·　21 December 2026</p>
       <h1>Privacy policy and terms of use</h1>
-      <p class="intro">Ai LensMark looks for clues in images, writing and videos. All checks run on your device. Before your first tab check, review how tab data is used and choose whether to consent. You start each check yourself. The extension does not send content or your labels to an external analysis service.</p>
+      <p class="intro">Ai LensMark looks for clues in images, writing and videos. All checks run on your device. On first use or when upgrading from an earlier version, review how tab data is used and choose whether to consent. You start each check yourself. The extension does not send content or your labels to an external analysis service.</p>
       <nav aria-label="Sections"><a href="#en-accuracy">Disclaimer</a><a href="#en-data">Data use</a><a href="#en-learning">Local learning</a><a href="#en-terms">Terms of use</a><a href="#en-hosting">Hosting</a><a href="#en-rights">Contact and licences</a></nav>
       <section id="en-accuracy">
         <h2>Accuracy disclaimer</h2>
@@ -122,7 +125,8 @@ Ai LensMark</div>
       </section>
       <section id="en-data">
         <h2>What does the extension read?</h2>
-        <p>Once you consent to tab processing, opening the extension menu reads the current tab URL to show the site name and check whether scanning is available. When you start Follow this tab, select an area or use a shortcut, the extension operates on the authorised tab. It reads page elements, visible text, image descriptions, media URLs and job links to find clues. It captures the visible part of the tab locally and crops relevant areas. Captures may include personal information or private communications. Scrolling, page updates and playback changes determine which items to check. Avoid using this feature on sensitive pages.</p>
+        <p>Once you consent to tab processing, opening the extension menu reads the current tab URL to show the site name and check whether scanning is available. If you choose “Not now”, Ai LensMark does not read the tab URL or page content. Opening the menu does not start a scan.</p>
+        <p>When you start Follow this tab, select an area or use a shortcut, the extension operates on the authorised tab. It reads page elements, visible text, image descriptions, media URLs and links to individual works to find clues. It captures the visible part of the tab locally and crops relevant areas. Captures may include personal information or private communications. Scrolling, page updates and playback changes determine which items to check. Avoid using this feature on sensitive pages.</p>
         <ul>
           <li><strong>Local checks</strong> analyse images, writing patterns, visible marks and up to three video frames. Enhanced checks use a second on-device image model. This can increase CPU, memory or battery use. WebGPU can provide graphics acceleration, with a CPU fallback.</li>
           <li><strong>Local prechecking</strong> is off by default. Start all local checks enables it together with enhanced checks and respects your learning preference. When enabled it reads nearby text and accessible images already loaded by the page. Browser restrictions may prevent checks until an image is visible.</li>
@@ -132,8 +136,10 @@ Ai LensMark</div>
       <section id="en-learning">
         <h2>Local learning and your labels</h2>
         <p>Local learning is on by default. Enhanced checks can prioritise items based on which categories yielded extra clues in the current tab. These temporary statistics are cleared when you stop or change pages. Model predictions are never taken as ground truth and the extension does not retrain its models.</p>
-        <p>If you mark an item as AI or human, browser storage keeps up to 256 labels on this device. Each contains your choice, a broad category and a salted SHA-256 fingerprint derived from coarse image colours and brightness (sampled pixels for low-detail images), normalised text or video source and poster URLs. Similar images can match in error. Resizing or cropping may prevent a match. The label record excludes the original image, text and URLs. Local storage also holds the random salt, revision ID, language, tab-check consent and learning preferences. Fingerprints can recognise repeated items. Treat them as private. They do not guarantee anonymity.</p>
-        <p>Matching items can show your labels. After enough varied feedback, similar items near a threshold may receive a faint personal clue. Undo a label in the details panel or clear all labels in the extension menu. Turning learning off pauses new labels and the use of existing labels without deleting them. Learning is disabled in incognito windows and on pages identified as sensitive. These checks are imperfect. Avoid scanning private pages.</p>
+        <p>If you mark an item as AI or human, browser storage keeps up to 256 labels on this device. Each contains your choice, a broad category and a salted SHA-256 fingerprint derived from coarse image colours and brightness (sampled pixels for low-detail images), normalised text or video source and poster URLs. Similar images can match in error. Resizing or cropping may prevent a match. The label record excludes the original image, text and URLs. Fingerprints can recognise repeated items. Treat them as private. They do not guarantee anonymity.</p>
+        <p><strong>Encryption on this device.</strong> The extension uses AES-256-GCM to encrypt labels, categories, fingerprints, the random salt used for matching, the revision ID, learning preferences, language and tab consent. The browser creates non-exportable keys for this installation and stores them separately on this device. Encryption cannot prevent access by someone who controls your device or browser. We cannot recover labels if the key is lost.</p>
+        <p><strong>Upgrading.</strong> To protect existing data, the extension encrypts previous labels and settings locally and checks the saved copy before removing the old one. If this fails, the old copy may remain unencrypted until a retry succeeds or you clear it. This process does not access web pages. Previous tab consent does not carry over.</p>
+        <p>Matching items can show your labels. After enough varied feedback, similar items near a threshold may receive a faint personal clue. Undo individual labels in the details panel. To remove all labels, open the menu on a regular web page, choose Clear labels under Local learning and confirm. Turning learning off pauses new labels and the use of existing labels without deleting them. Learning is disabled in incognito windows and on pages identified as sensitive. These checks are imperfect. Avoid scanning private pages.</p>
       </section>
       <section>
         <h2>Retention, removal and permissions</h2>
